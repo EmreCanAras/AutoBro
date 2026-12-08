@@ -1,0 +1,60 @@
+SHOP, John Doe, Elite Auto Repair, 123 Main St, john@eliteauto.com, 555-0001
+TECH, Ahmet Yılmaz, Engine
+TECH, Mehmet Demir, Brakes
+TECH, Ali Kaya, Transmission
+TECH, Veli Çelik, Electrical
+TECH, Mustafa Koç, Suspension
+SHOP, Jane Smith, Fast Fix Motors, 456 Elm St, jane@fastfix.com, 555-0002
+TECH, Hasan Öz, Engine
+TECH, Hüseyin Şahin, Brakes
+TECH, Caner Yıldız, Transmission
+TECH, Burak Aydın, Electrical
+TECH, Emre Polat, Suspension
+SHOP, Robert Brown, Browns Garage, 789 Oak Ave, robert@browns.com, 555-0003
+TECH, Oğuzhan Arslan, Engine
+TECH, Kaan Doğan, Brakes
+TECH, Cem Erdem, Transmission
+TECH, Volkan Gök, Electrical
+TECH, Serkan Tekin, Suspension
+SHOP, Emily Davis, City Center Auto, 321 Pine Rd, emily@citycenter.com, 555-0004
+TECH, Turan Bulut, Engine
+TECH, Gökhan Çetin, Brakes
+TECH, Barış Kaplan, Transmission
+TECH, Uğur Turan, Electrical
+TECH, Mert Aksoy, Suspension
+SHOP, Michael Wilson, Wilson Auto Care, 654 Maple Dr, michael@wilsonauto.com, 555-0005
+TECH, Yasin Kurt, Engine
+TECH, Onur Korkmaz, Brakes
+TECH, Batuhan Şen, Transmission
+TECH, Ozan Aslan, Electrical
+TECH, Enes Çelik, Suspension
+SHOP, Sarah Taylor, Apex Mechanics, 987 Cedar Ln, sarah@apexmech.com, 555-0006
+TECH, Kadir Yüksel, Engine
+TECH, Tolga Erol, Brakes
+TECH, Koray Yavuz, Transmission
+TECH, Hakan Koçak, Electrical
+TECH, Sinan Avcı, Suspension
+SHOP, David Anderson, Anderson Motors, 147 Birch St, david@andersonmotors.com, 555-0007
+TECH, Furkan Işık, Engine
+TECH, Berat Güneş, Brakes
+TECH, Umut Taş, Transmission
+TECH, Yiğit Karaca, Electrical
+TECH, Efe Erdoğan, Suspension
+SHOP, Laura Thomas, Precision Tuning, 258 Walnut Blvd, laura@precision.com, 555-0008
+TECH, Taha Yıldırım, Engine
+TECH, Alperen Çoban, Brakes
+TECH, Cengiz Öztürk, Transmission
+TECH, Eray Kılıç, Electrical
+TECH, Sercan Çetin, Suspension
+SHOP, James Jackson, Reliable Auto Service, 369 Spruce Way, james@reliableauto.com, 555-0009
+TECH, Görkem Bozkurt, Engine
+TECH, Arda Akın, Brakes
+TECH, Deniz Keskin, Transmission
+TECH, Utku Yalçın, Electrical
+TECH, Savaş Çakır, Suspension
+SHOP, Lisa White, Whites Auto Shop, 159 Ash Court, lisa@whitesauto.com, 555-0010
+TECH, Tayfun Mutlu, Engine
+TECH, Rıza Uçar, Brakes
+TECH, Engin Kalkan, Transmission
+TECH, İlker Çetin, Electrical
+TECH, Selim Efe, Suspension

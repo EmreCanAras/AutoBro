@@ -1,0 +1,111 @@
+shp_c1b3d5bf;BABAYAGA;camiden sağa dön dümdük yürü;1.0;0.0;
+shp_710bd809;Elite Auto Repair;123 Main St;1.0;0.0;
+shp_59b00355;Fast Fix Motors;456 Elm St;1.0;0.0;
+shp_2e28c73b;Browns Garage;789 Oak Ave;1.0;0.0;
+shp_aa9688ab;City Center Auto;321 Pine Rd;1.0;0.0;
+shp_258a6849;Wilson Auto Care;654 Maple Dr;1.0;0.0;
+shp_2fcef4a6;Apex Mechanics;987 Cedar Ln;1.0;0.0;
+shp_386fc184;Anderson Motors;147 Birch St;1.0;0.0;
+shp_047b3f6f;Precision Tuning;258 Walnut Blvd;1.0;0.0;
+shp_2b4d8089;Reliable Auto Service;369 Spruce Way;1.0;0.0;
+shp_101aa7ab;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_b4cf10da
+shp_b5185c26;Elite Auto Repair;123 Main St;1.0;0.0;tech_6330567c,tech_bcee800d,tech_187b94c1,tech_674d0dec,tech_b43cddac
+shp_92329375;Fast Fix Motors;456 Elm St;1.0;0.0;tech_78480a01,tech_4861127e,tech_e56df365,tech_81024633,tech_3606dc44
+shp_ec95c347;Browns Garage;789 Oak Ave;1.0;0.0;tech_69559299,tech_57c6413c,tech_03cbec7f,tech_067f7e51,tech_531688db
+shp_903f852d;City Center Auto;321 Pine Rd;1.0;0.0;tech_e816331c,tech_efc3bb35,tech_02a0edd0,tech_d44242ca,tech_a86d1505
+shp_7f3134b4;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_4cf6d139,tech_db7ecf22,tech_cdb35c04,tech_55bb3e6f,tech_df00387b
+shp_b9c864f4;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_c026479a,tech_fc5cdddc,tech_b6859e96,tech_590f4e6b,tech_b269a9b5
+shp_3b38b738;Anderson Motors;147 Birch St;1.0;0.0;tech_daf84b46,tech_729c2be4,tech_6966b9c2,tech_e9b3c955,tech_fc248258
+shp_06ae9c39;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_df5fbf40,tech_e5bc4398,tech_2c6b2daf,tech_8651a431,tech_b0e04885
+shp_f36c867f;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_9e6de520,tech_2a3488ab,tech_d4b3abb8,tech_332da95e,tech_61e2eab2
+shp_8464c8af;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_cf5ef97e,tech_8422f6b2,tech_e7bba428,tech_7db372c1,tech_89d015fe
+shp_d76d5a2a;Elite Auto Repair;123 Main St;1.0;0.0;tech_10a74ba7,tech_42a95399,tech_7762a3eb,tech_397a99f7,tech_7ef9052b
+shp_597926e5;Fast Fix Motors;456 Elm St;1.0;0.0;tech_73b68d05,tech_66e87057,tech_c979515d,tech_cce4a42e,tech_44b771b9
+shp_39ca5203;Browns Garage;789 Oak Ave;1.0;0.0;tech_896e4b16,tech_091297b3,tech_da3e76f4,tech_2f346cd2,tech_4fe39a44
+shp_2a08b0de;City Center Auto;321 Pine Rd;1.0;0.0;tech_98f99b90,tech_7e5c201f,tech_c24b787d,tech_4e8bde01,tech_f5871f7b
+shp_51c25dda;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_b0d75e7f,tech_a409abe8,tech_867eb05b,tech_8f8e0143,tech_778eed1c
+shp_84b9b0cb;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_91bf4474,tech_307c7878,tech_c467c588,tech_3ef5bfa5,tech_da34ea6b
+shp_15e46e91;Anderson Motors;147 Birch St;1.0;0.0;tech_d24e9810,tech_964c2e99,tech_4c0e3213,tech_7c9eeeab,tech_0fa7d43d
+shp_990c1de7;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_61845412,tech_24a11d51,tech_b5be2e0a,tech_d4ea7b2d,tech_a0ab91b4
+shp_48a98571;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_3335e2e8,tech_7694d94f,tech_7572b8b4,tech_8c70ce67,tech_297fea76
+shp_b486e548;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_98235b7a,tech_3d49be68,tech_6904363a,tech_205be14d,tech_08156d20
+shp_e2fbc7ad;Elite Auto Repair;123 Main St;1.0;0.0;tech_f0855f78,tech_a74dffd3,tech_1d467256,tech_4e87825d,tech_3622b8ca
+shp_9a45d9c4;Fast Fix Motors;456 Elm St;1.0;0.0;tech_2242a30d,tech_2a3b33da,tech_b0465a00,tech_83b9e2de,tech_0049b109
+shp_bd655bdf;Browns Garage;789 Oak Ave;1.0;0.0;tech_bde0d00c,tech_5bb19c8b,tech_4d614680,tech_2d69013b,tech_17ba3b46
+shp_3e0eedfa;City Center Auto;321 Pine Rd;1.0;0.0;tech_9bf143c4,tech_1e901977,tech_0f5f29c1,tech_14b6364b,tech_28c0071c
+shp_1aae1696;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_966624c5,tech_a1b43661,tech_1696fa3c,tech_785329fd,tech_df11077f
+shp_cd7c35fd;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_2019c21e,tech_e14f1bdb,tech_42e8f74f,tech_711b8911,tech_8bf066c1
+shp_d9e04eed;Anderson Motors;147 Birch St;1.0;0.0;tech_0f0813ad,tech_8276ab87,tech_cd18ddfd,tech_bd722b11,tech_2478aaf8
+shp_2f2a3058;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_7fde0733,tech_f3dcc31b,tech_cb137954,tech_05e9aa76,tech_93ec00ef
+shp_c69d7a06;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_b38d59ef,tech_30bf8da0,tech_5e90e3cf,tech_83aa46c7,tech_2d85ee0a
+shp_ba11cf55;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_04b6093a,tech_71552f2e,tech_7abf611d,tech_a0be349a,tech_e843aadc
+shp_023c8226;Elite Auto Repair;123 Main St;1.0;0.0;tech_53591973,tech_d433ad24,tech_524d1914,tech_09d14a5a,tech_83ce8693
+shp_786ad50b;Fast Fix Motors;456 Elm St;1.0;0.0;tech_73511be3,tech_1989ca80,tech_a6771673,tech_b1b21460,tech_9f8d1399
+shp_646bb96a;Browns Garage;789 Oak Ave;1.0;0.0;tech_0d604e6f,tech_9f429808,tech_95d0c04a,tech_2f7df9e1,tech_263c854e
+shp_a1151118;City Center Auto;321 Pine Rd;1.0;0.0;tech_1b52e61a,tech_19334aab,tech_4e9d5dd7,tech_192f48be,tech_168dea1d
+shp_be578f9c;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_2b10db0e,tech_7e4fd64a,tech_831219ad,tech_73810039,tech_2cd63a14
+shp_67a2813b;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_7c44264e,tech_33a584ee,tech_6bb7c842,tech_99d19913,tech_c3184769
+shp_fa9a61cc;Anderson Motors;147 Birch St;1.0;0.0;tech_733bc64b,tech_a26ddc4a,tech_bb091740,tech_7a41e994,tech_b389c78d
+shp_7d133ef5;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_948e7d1e,tech_96478eca,tech_1dc6820a,tech_b0d8e10a,tech_3cb777d3
+shp_644ccb63;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_9871b6f6,tech_93944a3a,tech_ec808d9a,tech_01acc3ae,tech_3ba5a0cd
+shp_dcb23872;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_5d5c1e22,tech_7d28905c,tech_fcacb463,tech_fc3bc5d0,tech_bfe4b07e
+shp_c1a3f3f1;Elite Auto Repair;123 Main St;1.0;0.0;tech_5c9d5333,tech_58bb7ff7,tech_82497ae4,tech_c89c403a,tech_d4661bdc
+shp_b6ae3038;Fast Fix Motors;456 Elm St;1.0;0.0;tech_b6665cf6,tech_309ec8f3,tech_01b7c9d9,tech_db698499,tech_73483525
+shp_3c80ab1b;Browns Garage;789 Oak Ave;1.0;0.0;tech_b1137f6c,tech_0c7847c6,tech_1bf620e4,tech_f07bb040,tech_50e226f2
+shp_3d96a45c;City Center Auto;321 Pine Rd;1.0;0.0;tech_d46b631b,tech_0563e378,tech_1330493d,tech_db75c38d,tech_a107d8a4
+shp_332f8908;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_49777b2d,tech_86913725,tech_0aa71e5f,tech_9ad9c6d0,tech_f25e730e
+shp_606f7127;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_7ffe2579,tech_c35cc650,tech_e71314e8,tech_79b7cfdb,tech_c5b689a5
+shp_fd3c862c;Anderson Motors;147 Birch St;1.0;0.0;tech_bb5e016f,tech_e73dd789,tech_ec4cbf03,tech_1c3ca311,tech_56327e9f
+shp_e2027cc7;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_96331a7c,tech_8fe06432,tech_6361cc5a,tech_b7871011,tech_15fcd7f2
+shp_9e8231fb;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_952ce8b4,tech_9ef5c8b8,tech_e5e098de,tech_f94aef63,tech_ec4dfd5f
+shp_a5f09a48;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_4ab7da76,tech_d9352605,tech_16a9a968,tech_f4a37946,tech_34b6b6b0
+shp_a5a43524;Elite Auto Repair;123 Main St;1.0;0.0;tech_f76fc414,tech_af3a4925,tech_79762814,tech_5d89ea2c,tech_dccf2a31
+shp_19dedbd9;Fast Fix Motors;456 Elm St;1.0;0.0;tech_ef5c8e80,tech_87ed4be7,tech_03865761,tech_39c84bf4,tech_228f36c3
+shp_98f10183;Browns Garage;789 Oak Ave;1.0;0.0;tech_b2ebeed4,tech_cade9655,tech_8cbdb4e6,tech_8bb2d9ef,tech_f79395db
+shp_eaf36426;City Center Auto;321 Pine Rd;1.0;0.0;tech_f783fe54,tech_91163220,tech_149e74b0,tech_2f5dc249,tech_0c81cc27
+shp_1ab65492;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_9efa5393,tech_6510f649,tech_101236d4,tech_13eced62,tech_1214a2a6
+shp_0cd3385c;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_a5da394a,tech_5e0caa79,tech_85a0bbc8,tech_384f32c8,tech_4c3cf1fe
+shp_f6aedc70;Anderson Motors;147 Birch St;1.0;0.0;tech_96a3d316,tech_6a5b3246,tech_aecf1fa8,tech_0f00dacc,tech_ff2b2f29
+shp_aa120d65;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_b8b30020,tech_b21abb94,tech_3d726bfb,tech_9eb371b4,tech_d711e828
+shp_57588467;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_a4fc2a91,tech_f17888b8,tech_9d68256a,tech_ab2052f2,tech_15bcccbe
+shp_42bafe91;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_e177ba24,tech_a3dc8841,tech_c35bb609,tech_ee71ed58,tech_565513ab
+shp_c0e69f83;Elite Auto Repair;123 Main St;1.0;0.0;tech_79226ef1,tech_0695dfbb,tech_22a086d9,tech_9c160343,tech_09015587
+shp_f1207091;Fast Fix Motors;456 Elm St;1.0;0.0;tech_273c75c8,tech_561e2c92,tech_6d97e76a,tech_b16abf9a,tech_4d77f0f4
+shp_c0675c3b;Browns Garage;789 Oak Ave;1.0;0.0;tech_d642df3a,tech_2436ec45,tech_dcadf500,tech_3736d41c,tech_958a77d2
+shp_5a723141;City Center Auto;321 Pine Rd;1.0;0.0;tech_2f1e299d,tech_cd670a56,tech_9b6aeefa,tech_579bb4e7,tech_09f5a5da
+shp_72d37465;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_7f9eedf5,tech_d47f0722,tech_242edb91,tech_c58e30c3,tech_d43c4b09
+shp_e3feb5f0;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_256eb2ab,tech_88f8507c,tech_e3c3efe0,tech_5356915d,tech_03f9d478
+shp_2ead18c9;Anderson Motors;147 Birch St;1.0;0.0;tech_4adb6c08,tech_3ec34d9b,tech_1a1da2c2,tech_a7c17913,tech_56b2ebe3
+shp_39f306d9;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_c327bae7,tech_b52a0ea7,tech_4405fe91,tech_153b01ff,tech_730b4c66
+shp_ae20e9cb;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_977219d8,tech_941d5ae0,tech_a9d7645e,tech_7159d9c6,tech_5d724c77
+shp_d5b27a9a;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_e38c6b58,tech_784f96cd,tech_888b8331,tech_5d6d59e2,tech_ce0d2f2e
+shp_29a08c87;Elite Auto Repair;123 Main St;1.0;0.0;tech_e65fe771,tech_eb8f4c8e,tech_5a8bcfa1,tech_ad380b38,tech_fc3eb9dd
+shp_bed6d7d8;Fast Fix Motors;456 Elm St;1.0;0.0;tech_57083548,tech_3b0764f9,tech_af6452fa,tech_ef77b560,tech_552bdf5a
+shp_1990fa57;Browns Garage;789 Oak Ave;1.0;0.0;tech_415016e2,tech_5efc0a2a,tech_d98de1b7,tech_802ceb8e,tech_8489e0c2
+shp_d5d5acc3;City Center Auto;321 Pine Rd;1.0;0.0;tech_40131cbd,tech_86f5be45,tech_356951a0,tech_93fbe8bb,tech_688db8ca
+shp_0cda908a;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_763093f6,tech_ca97d099,tech_fecc1678,tech_9aa6150a,tech_5b89b7ae
+shp_c0bacf74;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_cf1cdfe2,tech_8530b441,tech_d8e03c0c,tech_ad4f8e1a,tech_352e9419
+shp_91ec7aca;Anderson Motors;147 Birch St;1.0;0.0;tech_3917f408,tech_3e6443bf,tech_df81307e,tech_ca41a51b,tech_0d544e50
+shp_bc9dc5a7;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_a1bfd5e5,tech_8ba2658d,tech_65b05d2c,tech_3d162d7d,tech_f7e9c6d6
+shp_df05c514;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_719a6fc4,tech_3c2556f4,tech_2c0c9ba5,tech_d25bd6ef,tech_cb1575ed
+shp_2ded18a0;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_16fc9555,tech_1a420af9,tech_c3a3f0be,tech_d4bf524a,tech_dcf4a14a
+shp_9245ade3;Elite Auto Repair;123 Main St;1.0;0.0;tech_f6f158cb,tech_96ea353a,tech_76017159,tech_13a8eff2,tech_c58bcb35
+shp_4eb48c15;Fast Fix Motors;456 Elm St;1.0;0.0;tech_2857b4a3,tech_c658882f,tech_46bed2b2,tech_7c1137eb,tech_b0cd6e62
+shp_1df99435;Browns Garage;789 Oak Ave;1.0;0.0;tech_0af46e94,tech_7489f92f,tech_9d68f192,tech_6809bd31,tech_887a5b59
+shp_cce74f29;City Center Auto;321 Pine Rd;1.0;0.0;tech_213303f9,tech_7eedd561,tech_26cca1a9,tech_bcbcb8cc,tech_813074da
+shp_16955b6b;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_ddf31a82,tech_652d8f91,tech_269b580a,tech_0be48596,tech_4bf98170
+shp_0408153b;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_0a0adda8,tech_1b0b8f93,tech_f75c56fa,tech_ac284fb2,tech_0ee88b30
+shp_e64be122;Anderson Motors;147 Birch St;1.0;0.0;tech_afe391e7,tech_1f914f8d,tech_06e97363,tech_a8581654,tech_651e576c
+shp_5b57e97b;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_42b28150,tech_fc7968fd,tech_179f3b6b,tech_983a7a93,tech_150ee9db
+shp_38a17382;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_483021b5,tech_99e91207,tech_0d26682b,tech_9796f5e7,tech_201d9b5f
+shp_0b680266;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_36161bd9,tech_8e9c9159,tech_35ebe7ee,tech_01952e17,tech_91b6b5cc
+shp_998dc614;Elite Auto Repair;123 Main St;1.0;0.0;tech_41c6a388,tech_10356fa5,tech_6cb7343c,tech_2ae44a1a,tech_301fb7a8
+shp_0aadfbc1;Fast Fix Motors;456 Elm St;1.0;0.0;tech_06641298,tech_028e4396,tech_d2ba62a2,tech_6c5b03e1,tech_bf1d8186
+shp_39e21dcd;Browns Garage;789 Oak Ave;1.0;0.0;tech_cf4e972d,tech_a53a754e,tech_e4a012fe,tech_12150b5b,tech_3bc365df
+shp_addc65f7;City Center Auto;321 Pine Rd;1.0;0.0;tech_aa507638,tech_abaa55b0,tech_33a1ddca,tech_1c79b2e1,tech_98227f1e
+shp_caec6ab7;Wilson Auto Care;654 Maple Dr;1.0;0.0;tech_dbd71f1c,tech_0b60b646,tech_4a327586,tech_4cf50eb2,tech_ddcc2d01
+shp_89178134;Apex Mechanics;987 Cedar Ln;1.0;0.0;tech_e71ce5fb,tech_61e41f6a,tech_8c4bdca9,tech_bd262c69,tech_bdd3c4f7
+shp_a78ac177;Anderson Motors;147 Birch St;1.0;0.0;tech_7f4b3a39,tech_4e582dfa,tech_917db653,tech_de356e3c,tech_bd4c7fc3
+shp_7d70715a;Precision Tuning;258 Walnut Blvd;1.0;0.0;tech_30243725,tech_68a8d5eb,tech_1225e57a,tech_2c30bca9,tech_5d1df885
+shp_22e123a4;Reliable Auto Service;369 Spruce Way;1.0;0.0;tech_b44882c8,tech_6c88cf5b,tech_b3ebd04b,tech_25cb9f75,tech_e0fed1c7
+shp_e6a6da45;Whites Auto Shop;159 Ash Court;1.0;0.0;tech_ecd0c6d5,tech_253b51b4,tech_6b399731,tech_8ff8a651,tech_b28e5836

@@ -1,0 +1,4 @@
+apt_1d85cd8f;cmr_f1e084cc;shp_101aa7ab;veh_f16b544b;araba yırtıldı;2026-05-28T20:10:00;CONFIRMED;false;false
+apt_4ef98db1;cmr_75b2d5ae;shp_9e8231fb;veh_ba71606e;Anamı gaçırdılar ellama;2026-05-28T20:41:00;CONFIRMED;true;true
+apt_03b640fa;cmr_75b2d5ae;shp_3d96a45c;veh_ba71606e;Köye gidekene taşlı yoda tak tak ses verir durur;2026-05-28T22:23:00;SCHEDULED;false;false
+apt_d9461982;cmr_75b2d5ae;shp_9e8231fb;veh_ba71606e;anan;2026-05-22T22:21:00;SCHEDULED;false;null
